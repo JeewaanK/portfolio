@@ -12,9 +12,6 @@
   <meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/redesign.css" />
 </head>
@@ -81,6 +78,16 @@
       <!-- Coverage snapshot -->
       <aside class="coverage-panel" aria-label="Coverage snapshot">
         <div class="coverage-head"><span>Coverage</span><span>Rating · key figure</span></div>
+        <a href="pages/smci.html" class="coverage-row">
+          <span class="cov-ticker">SMCI</span>
+          <span class="cov-desc"><b>Super Micro Computer<span class="cov-tag">Equity</span></b>Buy · Nov 2026</span>
+          <span class="cov-metric"><span class="cov-metric-val">$32.25</span><span class="cov-metric-lbl">Price target</span></span>
+        </a>
+        <a href="pages/strl.html" class="coverage-row">
+          <span class="cov-ticker">STRL</span>
+          <span class="cov-desc"><b>Sterling Infrastructure<span class="cov-tag">Equity</span></b>Buy · Oct 2026 · Q3 update</span>
+          <span class="cov-metric"><span class="cov-metric-val">$601</span><span class="cov-metric-lbl">Price target</span></span>
+        </a>
         <a href="research.html#crwv" class="coverage-row">
           <span class="cov-ticker">CRWV</span>
           <span class="cov-desc"><b>CoreWeave 1L Term Loan<span class="cov-tag">Credit</span></b>Oaktree case competition · Feb 2026</span>
@@ -101,11 +108,6 @@
           <span class="cov-desc"><b>Ulta Beauty<span class="cov-tag">Equity</span></b>Buy · Nov 2025</span>
           <span class="cov-metric"><span class="cov-metric-val">$646</span><span class="cov-metric-lbl">Price target</span></span>
         </a>
-        <div class="coverage-row pending">
-          <span class="cov-ticker">STRL</span>
-          <span class="cov-desc"><b>Sterling Infrastructure<span class="cov-tag">Equity</span></b>Initiation in progress</span>
-          <span class="cov-metric"><span class="cov-metric-lbl">Coming soon</span></span>
-        </div>
       </aside>
     </div>
 
@@ -135,6 +137,54 @@
     </div>
 
     <div class="research-grid">
+      <!-- SMCI -->
+      <a href="pages/smci.html" class="research-card" data-kind="equity">
+        <div class="card-left">
+          <div class="card-type-row">
+            <span class="card-type-tag">Equity · Technology Hardware</span>
+            <span class="card-rating-pill pill-buy">Buy</span>
+          </div>
+          <div class="card-ticker">SMCI</div>
+          <div class="card-company-name">Super Micro Computer, Inc. · NASDAQ · Initiated Nov 2026</div>
+          <p class="card-thesis">The market prices SMCI on demand it doubts; our view is about what each dollar of AI infrastructure revenue earns and converts to cash. Integration margins stabilise at 11.61% after the FY2027 reset against 10.30% consensus by FY2029, and FY2027–29 free cash flow of $13.2bn runs 37.3% above FactSet — while modelling working capital getting worse. At 3.1x EBITDA, the target needs no multiple expansion.</p>
+          <div class="card-footer-row" style="margin-top:var(--space-6);padding-top:var(--space-5);border-top:1px solid var(--color-border);">
+            <span class="card-date">17 pages · Badger Fund</span>
+            <svg class="card-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </div>
+        </div>
+        <div class="card-right">
+          <div class="card-metrics-row">
+            <div class="card-metric"><div class="card-metric-val green">+28.9%</div><div class="card-metric-lbl">Upside to PT</div></div>
+            <div class="card-metric"><div class="card-metric-val">$32.25</div><div class="card-metric-lbl">Price Target</div></div>
+            <div class="card-metric"><div class="card-metric-val green">+37.3%</div><div class="card-metric-lbl">FY27–29E FCF vs. Cons.</div></div>
+          </div>
+        </div>
+      </a>
+
+      <!-- STRL -->
+      <a href="pages/strl.html" class="research-card" data-kind="equity">
+        <div class="card-left">
+          <div class="card-type-row">
+            <span class="card-type-tag">Equity · Engineering &amp; Construction</span>
+            <span class="card-rating-pill pill-buy">Buy</span>
+          </div>
+          <div class="card-ticker">STRL</div>
+          <div class="card-company-name">Sterling Infrastructure, Inc. · NASDAQ · Initiated Oct 2026 · Q3 review Nov 2026</div>
+          <p class="card-thesis">The Street had the wrong anchors on how fast E-Infrastructure converts backlog (122% vs. 114% in FY2027) and how much the CEC electrical mix dilutes margin (22.8% vs. 26.2%). Q3 2026 tested both: the E-Infrastructure margin printed 22.6% against our 22.9% and the Street's 25.2%, and revenue beat consensus by 32%. The next quarter is about delivery.</p>
+          <div class="card-footer-row" style="margin-top:var(--space-6);padding-top:var(--space-5);border-top:1px solid var(--color-border);">
+            <span class="card-date">16-page initiation · 8-page Q3 2026 earnings review</span>
+            <svg class="card-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </div>
+        </div>
+        <div class="card-right">
+          <div class="card-metrics-row">
+            <div class="card-metric"><div class="card-metric-val green">+19.9%</div><div class="card-metric-lbl">Upside to PT</div></div>
+            <div class="card-metric"><div class="card-metric-val">$601</div><div class="card-metric-lbl">Price Target</div></div>
+            <div class="card-metric"><div class="card-metric-val green">+32.3%</div><div class="card-metric-lbl">Q3 Revenue vs. Street</div></div>
+          </div>
+        </div>
+      </a>
+
       <!-- CRWV -->
       <a href="assets/pdfs/Team-Badger-CRWV-Pitch-Deck.pdf" target="_blank" rel="noopener" class="research-card" data-kind="credit">
         <div class="card-left">
@@ -168,7 +218,7 @@
           </div>
           <div class="card-ticker">HPQ</div>
           <div class="card-company-name">HP Inc. 4.20% Sr. Unsec. 2032 · Baa2/BBB · Oct 2025</div>
-          <p class="card-thesis">Defensive carry in BBB tech. HPQ trades ~20 bps wide to Dell despite lower leverage and stronger liquidity. Net leverage falling from 1.46× to 0.99× by FY27E creates upgrade optionality; Bloomberg horizon analysis shows a positive total return in every spread scenario.</p>
+          <p class="card-thesis">Defensive carry in BBB tech. HPQ trades ~20 bps wide to Dell despite lower leverage and stronger liquidity. Net leverage falling from 1.69× (FY25E) to 0.99× by FY27E creates upgrade optionality; Bloomberg horizon analysis shows a positive total return in every spread scenario.</p>
           <div class="card-footer-row" style="margin-top:var(--space-6);padding-top:var(--space-5);border-top:1px solid var(--color-border);">
             <span class="card-date">16 pages · Finance 640: Credit Trading</span>
             <svg class="card-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
@@ -226,7 +276,7 @@
           <div class="card-metrics-row">
             <div class="card-metric"><div class="card-metric-val green">+23.6%</div><div class="card-metric-lbl">Upside to PT</div></div>
             <div class="card-metric"><div class="card-metric-val">$646</div><div class="card-metric-lbl">Price Target</div></div>
-            <div class="card-metric"><div class="card-metric-val green">+13.3%</div><div class="card-metric-lbl">EPS vs. Street</div></div>
+            <div class="card-metric"><div class="card-metric-val green">+13.7%</div><div class="card-metric-lbl">EPS vs. Street</div></div>
           </div>
         </div>
       </a>

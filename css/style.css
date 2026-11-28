@@ -36,8 +36,8 @@
   --space-32: 8rem;
 
   /* Fonts */
-  --font-display: 'Instrument Serif', Georgia, serif;
-  --font-body:    'DM Sans', 'Helvetica Neue', sans-serif;
+  --font-display: 'Palatino Linotype', Palatino, 'Book Antiqua', 'URW Palladio L', 'P052', Georgia, serif;
+  --font-body:    'Palatino Linotype', Palatino, 'Book Antiqua', 'URW Palladio L', 'P052', Georgia, serif;
 
   /* Sequoia-inspired color palette */
   --color-bg:           #f5f3ee;

@@ -485,3 +485,15 @@ a.contact-link-item:hover .action-pill { color: var(--color-accent); border-colo
 @media (max-width: 480px) {
   .contact-link-item .action-pill { padding: 3px 9px; font-size: 0.62rem; letter-spacing: 0.04em; }
 }
+
+/* Research note (primary research / earnings update callouts) */
+.research-note { margin: calc(-1 * var(--space-1)) 0 var(--space-5) var(--space-6); padding: var(--space-4) var(--space-5); border-left: 2px solid var(--color-accent); border-radius: 0; background: var(--color-accent-light); }
+.research-note .case-label { margin-bottom: var(--space-2); }
+.research-note p { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.7; max-width: 72ch; }
+@media (max-width: 640px) { .research-note { margin-left: 0; } }
+
+/* Palatino: wider set than Instrument Serif, so display sizes step down ~15% */
+.hero-grid .hero-name { font-size: clamp(2.6rem, 0.9rem + 4.4vw, 5.3rem); letter-spacing: -0.02em; line-height: 1; }
+.display-heading { letter-spacing: -0.015em; }
+.page-hero .display-heading { font-size: clamp(2.2rem, 0.9rem + 3.4vw, 4rem); }
+.about-hero-inner .display-heading { font-size: clamp(2rem, 0.9rem + 2.6vw, 3.4rem); }
