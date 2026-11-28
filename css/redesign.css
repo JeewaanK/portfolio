@@ -497,3 +497,4 @@ a.contact-link-item:hover .action-pill { color: var(--color-accent); border-colo
 .display-heading { letter-spacing: -0.015em; }
 .page-hero .display-heading { font-size: clamp(2.2rem, 0.9rem + 3.4vw, 4rem); }
 .about-hero-inner .display-heading { font-size: clamp(2rem, 0.9rem + 2.6vw, 3.4rem); }
+.report-byline { font-size: var(--text-xs); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-text-muted); margin: calc(-1 * var(--space-2)) 0 var(--space-5); }
