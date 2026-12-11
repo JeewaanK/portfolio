@@ -520,3 +520,11 @@ a.contact-link-item:hover .action-pill { color: var(--color-accent); border-colo
 /* Seven-item nav: keep labels on one line; switch to the menu button before it wraps */
 .nav-link, .nav-cta { white-space: nowrap; }
 @media (max-width: 1100px) { .site-nav { display: none; } .menu-btn { display: flex; } }
+
+/* Primary research: survey case study */
+.pr-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
+.pr-links .pr-link { margin-top: 0; }
+.pr-case { margin-top: var(--space-12); padding-top: var(--space-8); border-top: 1px solid var(--color-border); }
+.pr-case .section-title { margin-bottom: var(--space-4); }
+.pr-case-lead { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.7; margin-bottom: var(--space-5); }
+.pr-case-note { margin-top: var(--space-4); margin-bottom: var(--space-4); font-size: var(--text-xs); color: var(--color-text-muted); line-height: 1.7; }
