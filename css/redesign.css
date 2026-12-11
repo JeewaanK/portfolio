@@ -528,3 +528,9 @@ a.contact-link-item:hover .action-pill { color: var(--color-accent); border-colo
 .pr-case .section-title { margin-bottom: var(--space-4); }
 .pr-case-lead { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.7; margin-bottom: var(--space-5); }
 .pr-case-note { margin-top: var(--space-4); margin-bottom: var(--space-4); font-size: var(--text-xs); color: var(--color-text-muted); line-height: 1.7; }
+
+/* Primary research: full-width lead card */
+.pr-card--wide { grid-column: 1 / -1; }
+@media (min-width: 1000px) {
+  .pr-card--wide .pr-rows { grid-template-columns: 5.5rem minmax(0, 1fr) 5.5rem minmax(0, 1fr); column-gap: var(--space-6); }
+}
