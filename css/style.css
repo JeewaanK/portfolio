@@ -233,7 +233,7 @@ table { border-collapse: collapse; width: 100%; }
 }
 .logo-sub-caps {
   font-family: var(--font-body);
-  font-size: 10.5px;
+  font-size: var(--text-2xs);
   font-weight: 500;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -568,7 +568,7 @@ table { border-collapse: collapse; width: 100%; }
   color: var(--color-text-faint);
 }
 .card-rating-pill {
-  font-size: 10px;
+  font-size: var(--text-2xs);
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -630,7 +630,7 @@ table { border-collapse: collapse; width: 100%; }
 .card-metric-val.green  { color: var(--color-buy); }
 .card-metric-val.forest { color: var(--color-accent); }
 .card-metric-lbl {
-  font-size: 10px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-text-faint);
@@ -649,7 +649,7 @@ table { border-collapse: collapse; width: 100%; }
   transition: transform var(--transition), color var(--transition);
 }
 .card-date {
-  font-size: 10px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-text-faint);
@@ -762,7 +762,7 @@ table { border-collapse: collapse; width: 100%; }
 .cred-badge {
   display: inline-block;
   margin-top: var(--space-3);
-  font-size: 10px;
+  font-size: var(--text-2xs);
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -890,7 +890,7 @@ table { border-collapse: collapse; width: 100%; }
 }
 .contact-link-text {}
 .contact-link-label {
-  font-size: 10px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--color-text-faint);
@@ -942,7 +942,7 @@ table { border-collapse: collapse; width: 100%; }
   margin-bottom: var(--space-5);
 }
 .meta-tag {
-  font-size: 10px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-text-muted);
@@ -986,7 +986,7 @@ table { border-collapse: collapse; width: 100%; }
   padding: var(--space-4) var(--space-5);
   background: var(--color-bg);
   border-bottom: 1px solid var(--color-border);
-  font-size: 10px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--color-text-muted);
@@ -1008,7 +1008,7 @@ table { border-collapse: collapse; width: 100%; }
 .sidebar-val.forest { color: var(--color-accent); }
 .sidebar-section-lbl {
   padding: var(--space-4) var(--space-5) var(--space-2);
-  font-size: 10px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--color-text-faint);
@@ -1091,7 +1091,7 @@ table { border-collapse: collapse; width: 100%; }
   background: var(--color-bg);
   text-align: left;
   padding: var(--space-3) var(--space-4);
-  font-size: 10px;
+  font-size: var(--text-2xs);
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1130,7 +1130,7 @@ table { border-collapse: collapse; width: 100%; }
   background: var(--color-surface-card);
 }
 .scenario-label {
-  font-size: 10px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--color-text-faint);
@@ -1164,7 +1164,7 @@ table { border-collapse: collapse; width: 100%; }
   background: var(--color-surface-card);
 }
 .risk-badge {
-  font-size: 9px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   font-weight: 600;
@@ -1236,7 +1236,7 @@ table { border-collapse: collapse; width: 100%; }
 
 .rv-section { margin-bottom: var(--space-8); }
 .rv-section-title {
-  font-size: 10px;
+  font-size: var(--text-2xs);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--color-accent);
@@ -1334,7 +1334,7 @@ table { border-collapse: collapse; width: 100%; }
 .criteria-item:nth-last-child(-n+3) { border-bottom: none; }
 .criteria-item:nth-last-child(-n+3):not(:nth-child(3n+1)):not(:nth-child(3n+2)):not(:nth-child(3n)) { border-bottom: 1px solid var(--color-border); }
 .criteria-label {
-  font-size: 10px;
+  font-size: var(--text-2xs);
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
